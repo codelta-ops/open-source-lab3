@@ -7,7 +7,7 @@ Share updates after each milestone.
 
 ## Review
 
-A maintainer checks that the change links to an existing issue.
+A maintainer confirms the linked issue, checks the verification steps, and records approval in the pull request.
 
 ## Contribution checklist
 
