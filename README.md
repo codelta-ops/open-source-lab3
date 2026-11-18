@@ -7,7 +7,7 @@ Share updates after each milestone.
 
 ## Review
 
-A maintainer reviews each change before it enters the main branch.
+A maintainer checks that the change links to an existing issue.
 
 ## Contribution checklist
 
