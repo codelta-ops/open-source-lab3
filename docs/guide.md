@@ -26,3 +26,5 @@ mkdocs build
 ```
 
 `mkdocs serve` 用于本地预览，`mkdocs build` 将网站生成到 `site/`。向 `main` 推送 `docs/` 或 `mkdocs.yml` 的修改后，部署工作流会把该目录发布至 `gh-pages` 分支。
+
+部署环境使用 Python 3.11。首次运行时，Actions 日志显示 Ubuntu 26.04 运行器没有 Python 3.9，因此将 `setup-python` 版本统一调整为 3.11。部署工作流文件本身的修改也会触发验证。
