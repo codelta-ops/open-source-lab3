@@ -1,0 +1,9 @@
+site_name: 开源项目协作实验
+site_url: https://codelta-ops.github.io/open-source-lab3/
+theme:
+  name: material
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 使用指南: guide.md
+  - API 参考: api.md
